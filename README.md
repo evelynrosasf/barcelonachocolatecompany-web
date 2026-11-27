@@ -2,25 +2,31 @@
 
 Static HTML mockup of the redesigned Barcelona Chocolate Company website. It keeps the original branding (logo, palette, BCC Ornamental / Tobias / Gill Sans Light) and is designed for desktop (1280 px).
 
+Languages: ENG (default), CAS (Castilian Spanish) and CAT (Catalan). The switch is in the header and the choice is remembered between pages.
+
 ## Pages
 
 | File | Page |
 | --- | --- |
 | `index.html` | Home |
 | `shop.html` | Shop (all chocolate) |
-| `origins.html` | Origins Collection, with a Dark / Milk chocolate filter |
+| `origins.html` | Origins Collection, with a Dark / Milk filter |
 | `signature.html` | Signature Collection |
 | `gift-boxes.html` | Gift boxes |
-| `drinks.html` | Drinks (placeholder: cacao husk shake) |
+| `drinks.html` | Drinks (Cacao Husk Shake) |
 | `product.html` | Product page (template, one per product) |
 | `cart.html` | Cart drawer |
 | `bean-to-bar.html` | Bean to Bar: the 7 steps, with short animations |
-| `about.html` | About (Barcelona, the workshop, Chef Olivier Fernández) |
+| `about.html` | About (Barcelona and Olivier Fernández) |
+| `account.html` | Account (sign in / create account, placeholder) |
+| `help.html` | Help: shipping, returns, contact, legal (placeholders) |
 
 Open `index.html` in a browser, or publish the repository with GitHub Pages (Settings, Pages, branch `main`, folder `/ (root)`).
 
+All text lives in `assets/site.js` (EN / ES / CA dictionary); each page marks its text with `data-t` keys.
+
 ## Placeholders still to confirm
 
-Anything in `[square brackets]` is a placeholder: free-shipping threshold, Origins prices (9.00 € is a stand-in), Drinks product details and photo, About copy and bio, opening hours and tours, newsletter offer.
+Anything in `[square brackets]` is a placeholder: Drinks price, shipping times, returns policy, legal texts, product pages' origin stories and tasting notes. Prices of Origins (9.00 €) are stand-ins. The "As featured in" names are placeholders. Checkout, Apple Pay, PayPal, account sign-in and the newsletter are not connected to a store yet.
 
-Not built yet: My account, Contact, one product page per bar, mobile layouts.
+Not built yet: one product page per bar, mobile layouts.
