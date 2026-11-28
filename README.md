@@ -16,7 +16,7 @@ Languages: ENG (default), CAS (Castilian Spanish) and CAT (Catalan). The switch 
 | `drinks.html` | Drinks (Cacao Husk Shake) |
 | `product.html` | Product page (template, one per product) |
 | `cart.html` | Cart drawer |
-| `bean-to-bar.html` | Bean to Bar: the 7 steps, with short animations |
+| `` | Bean to Bar: the 7 steps, with short animations |
 | `about.html` | About (Barcelona and Olivier Fernández) |
 | `account.html` | Account (sign in / create account, placeholder) |
 | `help.html` | Help: shipping, returns, contact, legal (placeholders) |
@@ -32,5 +32,5 @@ Anything in `[square brackets]` is a placeholder: Drinks price, shipping times, 
 Not built yet: one product page per bar, mobile layouts.
 
 ## Home interactions
-- The header sits over the red hero image; moving the cursor over the hero reveals an X-ray style lens (blue-inverted copy of the photo).
-- Home sections stack: scrolling down, each section slides over the previous one (CSS `position: sticky`, small JS in `index.html`; static site only).
+- The header sits over the red hero image. Scrolling down, the second section slides once over the hero (CSS `position: sticky`, small JS in `index.html`); after that the page scrolls normally.
+- The Bean to Bar process (animated step cards) now lives on the Home page; there is no separate Bean to Bar page.
