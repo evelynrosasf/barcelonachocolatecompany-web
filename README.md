@@ -16,7 +16,6 @@ Languages: ENG (default), CAS (Castilian Spanish) and CAT (Catalan). The switch 
 | `drinks.html` | Drinks (Cacao Husk Shake) |
 | `product.html` | Product page (template, one per product) |
 | `cart.html` | Cart drawer |
-| `` | Bean to Bar: the 7 steps, with short animations |
 | `about.html` | About (Barcelona and Olivier Fernández) |
 | `account.html` | Account (sign in / create account, placeholder) |
 | `help.html` | Help: shipping, returns, contact, legal (placeholders) |
