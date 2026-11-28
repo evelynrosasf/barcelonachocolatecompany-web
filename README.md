@@ -30,3 +30,7 @@ All text lives in `assets/site.js` (EN / ES / CA dictionary); each page marks it
 Anything in `[square brackets]` is a placeholder: Drinks price, shipping times, returns policy, legal texts, product pages' origin stories and tasting notes. Prices of Origins (9.00 €) are stand-ins. The "As featured in" names are placeholders. Checkout, Apple Pay, PayPal, account sign-in and the newsletter are not connected to a store yet.
 
 Not built yet: one product page per bar, mobile layouts.
+
+## Home interactions
+- The header sits over the red hero image; moving the cursor over the hero reveals an X-ray style lens (blue-inverted copy of the photo).
+- Home sections stack: scrolling down, each section slides over the previous one (CSS `position: sticky`, small JS in `index.html`; static site only).
