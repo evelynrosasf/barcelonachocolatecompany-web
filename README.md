@@ -26,7 +26,7 @@ All text lives in `assets/site.js` (EN / ES / CA dictionary); each page marks it
 
 ## Placeholders still to confirm
 
-Anything in `[square brackets]` is a placeholder: Drinks price, shipping times, returns policy, legal texts, product pages' origin stories and tasting notes. Prices of Origins (9.00 €) are stand-ins. The "As featured in" names are placeholders. Checkout, Apple Pay, PayPal, account sign-in and the newsletter are not connected to a store yet.
+Anything in `[square brackets]` is a placeholder: shipping times, returns policy and legal texts. The Vietnam 70% product page reuses the original site's copy (translated to ES/CA); the Drinks price is 15 €. The "As featured in" names are placeholders. Checkout, Apple Pay, PayPal, account sign-in and the newsletter are not connected to a store yet.
 
 Not built yet: one product page per bar, mobile layouts.
 
